@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Přihláška do klubu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="https://formsubmit.co/abauer@spskt.cz" method="POST">
+
+<div class="container">
+    <h1>Přihláška do klubu</h1>
+
+    <form id="form" enctype="multipart/form-data">
+        <label>
+            Přezdívka (povinné)
+            <input type="text" id="prezdivka" name="prezdivka" required>
+        </label>
+
+        <label>
+            Počet ukončených semestrů
+            <input type="number" name="semestry" min="0">
+        </label>
+
+        <label>
+            Číslo oblíbených dveří (UN533, EP130…)
+            <input type="text" name="oblibene_dvere" pattern="[A-Z]{2}[0-9]{3}">
+        </label>
+
+        <label>
+            Oblíbený typ matice
+            <select name="typ_matice">
+                <option>symetrická</option>
+                <option>diagonální</option>
+                <option>náhodná</option>
+            </select>
+        </label>
+
+        <label>
+            Vztah ke kvadratickým formám
+            <input type="range" min="0" max="100" value="50" id="vztah" name="vztah">
+            <span id="rangeValue">50</span>
+        </label>
+
+        <label>
+            Dokažu rozlišit
+            <select multiple>
+                <option>pozitivně definitní</option>
+                <option>semidefinitní</option>
+                <option>indefinitní</option>
+                <option>záleží na náladě</option>
+            </select>
+        </label>
+
+        <label>
+            Obrázek mého testu z lineární algebry
+            <input type="file" name="obrazek">
+        </label>
+
+        <label>
+            Email
+            <input type="email" id="email1" name="email1" required>
+        </label>
+
+        <label>
+            Email pro kontrolu
+            <input type="email" id="email2" name="email2" required>
+        </label>
+
+        <p id="warning"></p>
+
+        <div class="buttons">
+            <button type="submit">Odeslat přihlášku</button>
+            <button type="reset">Reset</button>
+        </div>
+    </form>
+
+    <p class="info">Výsledky se přijímají na váš email.</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
